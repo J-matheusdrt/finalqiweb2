@@ -1,0 +1,61 @@
+@charset "utf-8";
+*{
+	font-family:
+	verdana,arial,times new roman,fantasy, algerian;
+ }
+
+ html{
+    background-image:url(imagens/decoracao.jpg);
+    background-size: cover;
+     background-repeat:no-repeat;
+	 background-attachment:fixed;
+	 background-image:center-left;
+
+ }
+ body{
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;  }
+
+form{
+    border-radius: 10px;
+    border-style:groove;
+    border-color: rgb(24, 4, 4);
+    background-color: #e0522e6e;
+    align-items:center; 
+    height: 295px;}
+
+
+input{
+        cursor: pointer;
+        text-align: center;
+        border-radius: 10px;
+        height: 40px;
+        width: 150px; }
+
+h6{
+  
+    text-align: center;
+    color: rgb(0, 0, 0);
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px; }
+
+#botao{
+  margin-left: 6px;
+    width: 146px;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    color: rgb(20, 10, 10);
+    font-size: 12px;
+    font-weight: bold; }
+
+    #volta{
+        
+        list-style: none;
+        text-align: center;
+        margin-top: 3px;
+        font-size: 12px;
+        font-weight: bold; }

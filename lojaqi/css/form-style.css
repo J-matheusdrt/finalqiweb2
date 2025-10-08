@@ -1,0 +1,111 @@
+/* Importando fontes e definindo a paleta de cores */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap');
+
+:root {
+    --cor-primaria: #a91a1a;
+    --cor-secundaria: #f5eadd;
+    --cor-acento: #1a1a1a;
+    --cor-fundo: #212121;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+}
+
+body {
+    /* Usando sua imagem de fundo com uma sobreposição escura para legibilidade */
+    background-image: linear-gradient(rgba(33, 33, 33, 0.8), rgba(33, 33, 33, 0.8)), url(../imagem/decoracao.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    
+    color: var(--cor-secundaria);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 1rem;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 420px;
+    padding: 2.5rem;
+    background-color: var(--cor-acento);
+    border-radius: 10px;
+    border: 2px solid var(--cor-primaria);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+h6 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: var(--cor-secundaria);
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+input {
+    background-color: var(--cor-fundo);
+    border: 1px solid var(--cor-primaria);
+    border-radius: 5px;
+    padding: 15px;
+    color: var(--cor-secundaria);
+    font-size: 1rem;
+    margin-bottom: 1.5rem; /* Aumenta o espaçamento */
+    width: 100%;
+    transition: border-color 0.3s ease;
+}
+
+input::placeholder {
+    color: #888;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--cor-secundaria);
+}
+
+.btn-submit {
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border: none;
+    padding: 15px;
+    border-radius: 25px;
+    border-radius: 5px;
+    text-transform: uppercase;
+}
+
+.btn-submit:hover {
+    background-color: #c82c2c; /* Vermelho mais claro no hover */
+}
+
+.link-volta {
+    list-style: none;
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.link-volta a {
+    color: var(--cor-secundaria);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.link-volta a:hover {
+    color: var(--cor-primaria);
+}

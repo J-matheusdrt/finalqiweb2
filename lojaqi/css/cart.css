@@ -1,0 +1,68 @@
+/* Cart-specific styles based on the site's main theme (estilo.css)
+   This file is intentionally scoped to .cart-page and .cart-panel so it
+   doesn't affect other pages. */
+
+:root {
+    --cor-primaria: #a91a1a;
+    --cor-secundaria: #f5eadd;
+    --cor-acento: #1a1a1a;
+    --cor-fundo: #212121;
+}
+
+.cart-page { /* container for the entire cart page */
+    background: linear-gradient(180deg, rgba(33,33,33,0.95), rgba(20,20,20,0.95));
+    color: var(--cor-secundaria);
+    min-height: 100vh;
+    padding: 2rem 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+.cart-panel {
+    /* Lighter inner card (matches previous layout) */
+    background: #ffffff;
+    color: var(--cor-acento);
+    width: 100%;
+    max-width: 980px;
+    border-radius: 12px;
+    padding: 1.25rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+    border: 1px solid rgba(0,0,0,0.06);
+}
+
+.cart-panel h2 {
+    text-align: center;
+    margin: 0 0 0.75rem 0;
+    color: var(--cor-acento);
+}
+
+.cart-table { width: 100%; border-collapse: collapse; }
+.cart-table th, .cart-table td { padding: 10px 8px; border-bottom: 1px solid rgba(0,0,0,0.06); }
+.cart-table th { text-align: left; color: rgba(0,0,0,0.7); }
+
+.cart-table .product { display:flex; gap:0.75rem; align-items:center; }
+.cart-table .product img { width:90px; height:70px; object-fit:cover; border-radius:6px; }
+
+.q-input { width:70px; padding:6px 8px; border-radius:6px; border:1px solid rgba(0,0,0,0.12); background:#fff; color:#111; text-align:center; font-weight:600; }
+
+.cart-actions button { background:transparent; border:none; color:var(--cor-acento); cursor:pointer; text-decoration:underline; margin-left:6px }
+
+.btn-submit { background: var(--cor-primaria); color: var(--cor-secundaria); padding:10px 16px; border-radius:6px; border:none; cursor:pointer }
+
+/* Button variants used inside the cart rows */
+.btn-plain { background:transparent; border:none; color:#444; cursor:pointer; padding:6px 8px; text-decoration:underline }
+.btn-danger { background:transparent; border:1px solid rgba(169,26,26,0.12); color:var(--cor-primaria); padding:6px 8px; border-radius:6px; cursor:pointer }
+.btn-outline { background:transparent; border:1px solid rgba(0,0,0,0.06); padding:6px 8px; border-radius:6px; cursor:pointer; color:var(--cor-acento) }
+
+.btn-plain:hover, .btn-outline:hover { background: rgba(0,0,0,0.03); }
+.btn-danger:hover { background: rgba(169,26,26,0.06); }
+
+.mensagem { margin-bottom:12px; }
+.mensagem .alert { padding:10px 12px; border-radius:6px; }
+.alert-success { background: #e8f7ec; color: #0b6b2f; }
+.alert-danger { background: #fdecea; color: #8a1f1f; }
+
+@media (max-width:720px) {
+    .cart-table .product img { width:64px; height:48px; }
+    .cart-panel { padding: 0.75rem; }
+}
